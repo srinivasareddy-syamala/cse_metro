@@ -1,0 +1,4 @@
+rqcode
+streamlit
+uuid
+gtts
